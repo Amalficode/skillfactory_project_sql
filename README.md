@@ -1,1 +1,13 @@
-# skillfactory_project_sql
+# Проект: Анализ вакансий из HeadHunter (SQL + Python)
+
+Учебный проект по исследовательскому анализу данных (**Data Understanding**) базы вакансий HeadHunter в СУБД **PostgreSQL** с обработкой и визуализацией результатов на **Python**.
+
+## Цель проекта
+Изучить структуру рынка IT-вакансий, работодателей и регионов, а также провести детальный предметный анализ сегмента **Data Science** (требования к опыту, ключевым навыкам `Python` / `SQL` и уровню зарплат) перед построением рекомендательной ML-модели для кадрового агентства.
+
+## Стек технологий
+* **PostgreSQL** (`JOIN` / `LEFT JOIN`, `GROUP BY` / `HAVING`, `CTE`, `UNION ALL`, `COALESCE`, `FILTER`, `unnest`)
+* **Python** (`psycopg2`, `pandas`, `matplotlib`, `seaborn`)
+
+## Файлы репозитория
+* [`Project_2_HH_SQL_GitHub.ipynb`](./Project_2_HH_SQL_GitHub.ipynb) — основной ноутбук с SQL-запросами, графиками, дополнительными исследованиями и выводами.
